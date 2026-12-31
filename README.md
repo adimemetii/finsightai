@@ -90,6 +90,21 @@ FinSight AI/
 
 ---
 
+## Public repository data policy
+
+This repository is safe to keep public. Credentials belong only in local
+`.env` files or Render environment variables; they are never committed.
+Uploaded business files, generated Power BI exports, per-user folders, and
+trained models are runtime data and are intentionally ignored by Git. They
+are created on demand by the application and, in production, the durable
+source of truth is the configured MySQL database.
+
+The root `finsightai.pbix` file is only the reusable, non-user-specific Power
+BI layout template. Do not add customer exports, database dumps, model files,
+or additional PBIX files to the public repository.
+
+---
+
 ## Database schema
 
 Created by `init_db.py`. The MySQL database is **`finsightai`**.

@@ -3,10 +3,15 @@ __pycache__/
 *.pyc
 .venv/
 
-# Local uploads and raw business data must not be committed.
+# Local uploads, raw business data, and per-user runtime artifacts must not be committed.
 uploads/*
 users/*
 companies-data/*
+models/*
 *.csv
 *.xlsx
 *.xls
+*.pkl
+*.pbix
+!finsightai.pbix
+users.csv
